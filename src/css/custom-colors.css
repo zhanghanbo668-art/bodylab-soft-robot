@@ -1,0 +1,11 @@
+/* Custom color tokens for copied business components */
+/* These complete the Tailwind v4 theme without modifying style.css */
+
+@theme {
+  --color-neon-green: #4ADE80;
+  --color-neon-pink: #EC4899;
+  --color-neon-purple: #A78BFA;
+  --color-cyber-border: #1E1E2A;
+  --color-cyber-card: #12121A;
+  --color-cyber-elevated: #1A1A24;
+}
