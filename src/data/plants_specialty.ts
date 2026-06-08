@@ -18,7 +18,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
   // SUCCULENTS & CACTI (20 plants: sp001–sp020)
   // ═══════════════════════════════════════════════════════════════════════════
   {
-    id: 'sp001', name: '芦荟', name_en: 'Aloe Vera', scientific_name: 'Aloe vera',
+    id: 'sp001', name: "Aloe Vera", name_en: "Aloe Vera", scientific_name: "Aloe vera",
     family: 'Asphodelaceae', category: 'succulent',
     height_min_cm: 30, height_max_cm: 60, width_min_cm: 25, width_max_cm: 45,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:50,
@@ -32,11 +32,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'seed'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'yellow-orange', flower_season:'summer', foliage_color: ['green', 'grey-green'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Arabian Peninsula', native_climate: 'Arid tropical',
-    description: '芦荟凝胶具有药用价值，可用于护肤和烫伤处理。耐旱性强，适合新手养护。需充足光照，浇水宁干勿湿。冬季减少浇水频率。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 90
   },
   {
-    id: 'sp002', name: '玉树', name_en: 'Jade Plant', scientific_name: 'Crassula ovata',
+    id: 'sp002', name: "Jade Plant", name_en: "Jade Plant", scientific_name: "Crassula ovata",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 30, height_max_cm: 90, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:5,
@@ -50,11 +50,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale', 'spider mites'],
     flowering: true, flower_color:'white-pink', flower_season:'spring', foliage_color: ['green', 'green-yellow'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '翡翠木/金钱树，寓意招财进宝。树形多肉，老桩盆景效果极佳。喜充足光照，可全日照。冬季休眠期少浇水。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 85
   },
   {
-    id: 'sp003', name: '月影', name_en: 'Mexican Snowball', scientific_name: 'Echeveria elegans',
+    id: 'sp003', name: "Mexican Snowball", name_en: "Mexican Snowball", scientific_name: "Echeveria elegans",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 8, height_max_cm: 15, width_min_cm: 10, width_max_cm: 25,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:5,
@@ -68,11 +68,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['leaf cutting', 'offsets', 'seed'], common_pests:['mealybugs', 'aphids'],
     flowering: true, flower_color:'pink-yellow', flower_season:'spring', foliage_color: ['blue-green', 'pink-tipped'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico (Hidalgo, Veracruz)', native_climate: 'Semi-arid highland',
-    description: '经典蓝色月影，莲座形态完美。叶片覆白粉，充分光照下叶尖泛粉红。耐旱，夏季休眠需控制浇水。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 80
   },
   {
-    id: 'sp004', name: '紫珍珠', name_en: 'Perle von Nurnberg', scientific_name: 'Echeveria Perle von Nurnberg',
+    id: 'sp004', name: "Perle von Nurnberg", name_en: "Perle von Nurnberg", scientific_name: "Echeveria Perle von Nurnberg",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 10, height_max_cm: 20, width_min_cm: 12, width_max_cm: 25,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:5,
@@ -86,11 +86,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['leaf cutting', 'offsets', 'seed'], common_pests:['mealybugs', 'aphids'],
     flowering: true, flower_color:'pink-orange', flower_season:'spring', foliage_color: ['purple-grey', 'pink'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico (hybrid cultivar)', native_climate: 'Semi-arid highland',
-    description: '经典杂交品种，叶片呈梦幻紫粉色。莲座直径可达20cm。需充足光照以保持色彩，缺光易徒长变绿。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 80
   },
   {
-    id: 'sp005', name: '条纹十二卷', name_en: 'Zebra Haworthia', scientific_name: 'Haworthia fasciata',
+    id: 'sp005', name: "Zebra Haworthia", name_en: "Zebra Haworthia", scientific_name: "Haworthia fasciata",
     family: 'Asphodelaceae', category: 'succulent',
     height_min_cm: 8, height_max_cm: 15, width_min_cm: 5, width_max_cm: 12,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:8,
@@ -104,11 +104,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green', 'white-striped'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '叶片有白色条纹突起，形如斑马纹。相比其他多肉更耐阴，适合室内散射光环境。根系浅，宜用浅盆栽种。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 82
   },
   {
-    id: 'sp006', name: '玉露', name_en: 'Cooper\'s Haworthia', scientific_name: 'Haworthia cooperi',
+    id: 'sp006', name: "Cooper's Haworthia", name_en: "Cooper's Haworthia", scientific_name: "Haworthia cooperi",
     family: 'Asphodelaceae', category: 'succulent',
     height_min_cm: 5, height_max_cm: 10, width_min_cm: 6, width_max_cm: 15,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:4,
@@ -122,11 +122,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['translucent green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '叶片顶端透明如水晶，通过"窗面"进行光合作用。比一般多肉更耐阴，忌暴晒。放在朝东窗台最适宜。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 83
   },
   {
-    id: 'sp007', name: '翡翠珠', name_en: 'String of Pearls', scientific_name: 'Senecio rowleyanus',
+    id: 'sp007', name: "String of Pearls", name_en: "String of Pearls", scientific_name: "Senecio rowleyanus",
     family: 'Asteraceae', category: 'succulent',
     height_min_cm: 5, height_max_cm: 15, width_min_cm: 15, width_max_cm: 60,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:1,
@@ -140,11 +140,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'aphids', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'spring', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Southwest Africa (Namibia, Cape Province)', native_climate: 'Subtropical (semi-arid)',
-    description: '珠串般垂吊生长，叶片形如绿色豌豆。喜明亮散射光，忌暴晒。浇水需注意不要淋湿叶片，易腐烂。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 75
   },
   {
-    id: 'sp008', name: '新玉缀', name_en: 'Burro\'s Tail', scientific_name: 'Sedum morganianum',
+    id: 'sp008', name: "Burro's Tail", name_en: "Burro's Tail", scientific_name: "Sedum morganianum",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 5, height_max_cm: 10, width_min_cm: 20, width_max_cm: 60,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:2,
@@ -158,11 +158,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'pink-red', flower_season:'summer', foliage_color: ['blue-green', 'pink-tipped'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico (Veracruz)', native_climate: 'Semi-arid highland',
-    description: '茎叶紧密重叠如松鼠尾巴，叶子极易碰落。需充足光照保持紧凑形态。适合高处吊盆欣赏垂吊效果。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 73
   },
   {
-    id: 'sp009', name: '熊童子', name_en: 'Panda Plant', scientific_name: 'Kalanchoe tomentosa',
+    id: 'sp009', name: "Panda Plant", name_en: "Panda Plant", scientific_name: "Kalanchoe tomentosa",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 15, height_max_cm: 40, width_min_cm: 10, width_max_cm: 25,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:5,
@@ -176,11 +176,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'yellow-brown', flower_season:'summer', foliage_color: ['grey-green', 'brown-tipped'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Madagascar', native_climate: 'Tropical (semi-arid)',
-    description: '叶片覆白色绒毛，顶端有褐色斑点，形似熊猫耳朵。忌水沾叶面，需从底部浇水。充足光照下叶尖褐色更明显。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 78
   },
   {
-    id: 'sp010', name: '福娘', name_en: 'Pig\'s Ear / Cotyledon', scientific_name: 'Cotyledon orbiculata',
+    id: 'sp010', name: "Pig's Ear / Cotyledon", name_en: "Pig's Ear / Cotyledon", scientific_name: "Cotyledon orbiculata",
     family: 'Crassulaceae', category: 'succulent',
     height_min_cm: 20, height_max_cm: 60, width_min_cm: 15, width_max_cm: 40,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:6,
@@ -194,11 +194,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale', 'aphids'],
     flowering: true, flower_color:'orange-red', flower_season:'summer', foliage_color: ['grey-green', 'red-edged'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'South Africa', native_climate: 'Subtropical (arid to semi-arid)',
-    description: '叶片肥厚覆白粉，边缘紫红如胭脂。夏秋季开钟形橙红色花。喜强光，光照不足叶片会拉长变绿。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 76
   },
   {
-    id: 'sp011', name: '生石花', name_en: 'Living Stones', scientific_name: 'Lithops spp.',
+    id: 'sp011', name: "Living Stones", name_en: "Living Stones", scientific_name: "Lithops spp.",
     family: 'Aizoaceae', category: 'succulent',
     height_min_cm: 2, height_max_cm: 5, width_min_cm: 1, width_max_cm: 4,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:2,
@@ -212,11 +212,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'expert', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['mealybugs', 'scale', 'root rot'],
     flowering: true, flower_color:'yellow, white', flower_season:'fall', foliage_color: ['grey', 'brown', 'cream', 'mottled'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southern Africa (Namibia, South Africa, Botswana)', native_climate: 'Arid to hyper-arid',
-    description: '拟态卵石的多肉奇观。每年蜕皮一次，秋季开雏菊状花朵。浇水周期需严格控管，夏季休眠断水，冬季停止浇水。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 55
   },
   {
-    id: 'sp012', name: '非洲霸王鞭', name_en: 'African Milk Tree', scientific_name: 'Euphorbia trigona',
+    id: 'sp012', name: "African Milk Tree", name_en: "African Milk Tree", scientific_name: "Euphorbia trigona",
     family: 'Euphorbiaceae', category: 'succulent',
     height_min_cm: 60, height_max_cm: 180, width_min_cm: 15, width_max_cm: 40,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:5,
@@ -230,11 +230,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'scale'],
     flowering: false, flower_color:null, flower_season:null, foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Central Africa (Cameroon to Gabon)', native_climate: 'Tropical (semi-arid)',
-    description: '三棱状茎干如蜡烛，生长迅速。株形呈柱状向上，适合大型室内空间。乳汁有毒，需注意防护。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 55
   },
   {
-    id: 'sp013', name: '虎刺梅', name_en: 'Crown of Thorns', scientific_name: 'Euphorbia milii',
+    id: 'sp013', name: "Crown of Thorns", name_en: "Crown of Thorns", scientific_name: "Euphorbia milii",
     family: 'Euphorbiaceae', category: 'succulent',
     height_min_cm: 30, height_max_cm: 80, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:6,
@@ -248,11 +248,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'spider mites'],
     flowering: true, flower_color:'red, pink, yellow', flower_season:'year-round', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Madagascar', native_climate: 'Tropical (semi-arid)',
-    description: '多刺灌木，苞片花色丰富（红、粉、黄、白）。全年可开花，喜全日照。多刺和有毒乳汁需注意。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 50
   },
   {
-    id: 'sp014', name: '白毛掌', name_en: 'Bunny Ear Cactus', scientific_name: 'Opuntia microdasys',
+    id: 'sp014', name: "Bunny Ear Cactus", name_en: "Bunny Ear Cactus", scientific_name: "Opuntia microdasys",
     family: 'Cactaceae', category: 'succulent',
     height_min_cm: 20, height_max_cm: 60, width_min_cm: 15, width_max_cm: 50,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:2,
@@ -266,11 +266,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Central and Northern Mexico', native_climate: 'Arid to semi-arid desert',
-    description: '兔耳仙人掌，茎节扁平如兔耳。无长刺但有微芒（glochids），触碰后会刺入皮肤。喜全日照和干燥环境。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 60
   },
   {
-    id: 'sp015', name: '银毛球', name_en: 'Pincushion Cactus', scientific_name: 'Mammillaria spp.',
+    id: 'sp015', name: "Pincushion Cactus", name_en: "Pincushion Cactus", scientific_name: "Mammillaria spp.",
     family: 'Cactaceae', category: 'succulent',
     height_min_cm: 5, height_max_cm: 25, width_min_cm: 5, width_max_cm: 15,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:1,
@@ -284,11 +284,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs', 'spider mites'],
     flowering: true, flower_color:'pink, red, white', flower_season:'spring-summer', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico, Caribbean, Central America', native_climate: 'Arid to semi-arid',
-    description: '小型球状仙人掌，顶部开小花呈冠冕状。易生侧芽形成群生。品种丰富，刺形和花色多样。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 65
   },
   {
-    id: 'sp016', name: '绯牡丹', name_en: 'Moon Cactus', scientific_name: 'Gymnocalycium mihanovichii',
+    id: 'sp016', name: "Moon Cactus", name_en: "Moon Cactus", scientific_name: "Gymnocalycium mihanovichii",
     family: 'Cactaceae', category: 'succulent',
     height_min_cm: 3, height_max_cm: 8, width_min_cm: 3, width_max_cm: 8,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:2,
@@ -302,11 +302,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs'],
     flowering: true, flower_color:'pink', flower_season:'summer', foliage_color: ['red', 'pink', 'orange', 'yellow'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'South America (Paraguay, Argentina)', native_climate: 'Subtropical',
-    description: '彩色球体仙人掌，因缺乏叶绿素需嫁接在绿色砧木上生长。顶部彩球直径3-8cm。忌暴晒。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 65
   },
   {
-    id: 'sp017', name: '金琥', name_en: 'Golden Barrel Cactus', scientific_name: 'Echinocactus grusonii',
+    id: 'sp017', name: "Golden Barrel Cactus", name_en: "Golden Barrel Cactus", scientific_name: "Echinocactus grusonii",
     family: 'Cactaceae', category: 'succulent',
     height_min_cm: 15, height_max_cm: 60, width_min_cm: 15, width_max_cm: 60,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:2,
@@ -320,11 +320,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 4, propagation_methods:['seed'], common_pests:['scale', 'mealybugs', 'root rot'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'golden-spined'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Central Mexico (Hidalgo, Queretaro)', native_climate: 'Arid desert',
-    description: '金刺球仙人掌，经典仙人掌代表。生长缓慢但寿命极长。需全日照种植，冬季低温休眠期断水。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 62
   },
   {
-    id: 'sp018', name: '复活节仙人掌', name_en: 'Easter Cactus', scientific_name: 'Schlumbergera gaertneri',
+    id: 'sp018', name: "Easter Cactus", name_en: "Easter Cactus", scientific_name: "Schlumbergera gaertneri",
     family: 'Cactaceae', category: 'succulent',
     height_min_cm: 15, height_max_cm: 30, width_min_cm: 20, width_max_cm: 45,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:4,
@@ -338,11 +338,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'scale', 'spider mites'],
     flowering: true, flower_color:'red, pink', flower_season:'spring', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Southeastern Brazil (Atlantic Forest)', native_climate: 'Tropical montane',
-    description: '附生仙人掌，春季开红色管状花。比蟹爪兰更耐热。花芽分化需12-14小时黑暗和凉爽夜温。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 72
   },
   {
-    id: 'sp019', name: '沙漠玫瑰', name_en: 'Desert Rose', scientific_name: 'Adenium obesum',
+    id: 'sp019', name: "Desert Rose", name_en: "Desert Rose", scientific_name: "Adenium obesum",
     family: 'Apocynaceae', category: 'succulent',
     height_min_cm: 30, height_max_cm: 100, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:10,
@@ -356,11 +356,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'spider mites', 'aphids'],
     flowering: true, flower_color:'pink, red, white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'East Africa (Somalia, Kenya, Tanzania) and Arabian Peninsula', native_climate: 'Arid tropical',
-    description: '膨大茎干如雕塑，花朵似玫瑰。夏季开花旺盛，冬季休眠落叶。汁液有毒需注意。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 68
   },
   {
-    id: 'sp020', name: '维多利亚女王龙舌兰', name_en: 'Queen Victoria Agave', scientific_name: 'Agave victoriae-reginae',
+    id: 'sp020', name: "Queen Victoria Agave", name_en: "Queen Victoria Agave", scientific_name: "Agave victoriae-reginae",
     family: 'Asparagaceae', category: 'succulent',
     height_min_cm: 15, height_max_cm: 30, width_min_cm: 20, width_max_cm: 40,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:15,
@@ -374,7 +374,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 4, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs', 'weevils'],
     flowering: true, flower_color:'green-white', flower_season:'summer', foliage_color: ['dark green', 'white-edged'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Northern Mexico (Coahuila, Nuevo Leon)', native_climate: 'Arid highland',
-    description: '叶片有白色纵向条纹和顶端棘刺，几何对称感极强。生长极慢但形态规整，观赏价值高。',
+    description: "Drought-tolerant succulent, bright light, minimal water.",
     human_friendly_score: 70
   },
 
@@ -382,7 +382,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
   // PALMS & LARGE PLANTS (15 plants: sp021–sp035)
   // ═══════════════════════════════════════════════════════════════════════════
   {
-    id: 'sp021', name: '袖珍椰子', name_en: 'Parlor Palm', scientific_name: 'Chamaedorea elegans',
+    id: 'sp021', name: "Parlor Palm", name_en: "Parlor Palm", scientific_name: "Chamaedorea elegans",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 30, height_max_cm: 120, width_min_cm: 20, width_max_cm: 60,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -396,11 +396,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern Mexico, Guatemala', native_climate: 'Tropical rainforest understory',
-    description: '经典室内小型棕榈，耐阴性强。适合桌面和办公室。对湿度有一定要求，叶尖易枯黄。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 88
   },
   {
-    id: 'sp022', name: '散尾葵', name_en: 'Areca Palm', scientific_name: 'Chrysalidocarpus lutescens',
+    id: 'sp022', name: "Areca Palm", name_en: "Areca Palm", scientific_name: "Chrysalidocarpus lutescens",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 180, width_min_cm: 40, width_max_cm: 100,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:60,
@@ -414,11 +414,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'yellow-green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Madagascar', native_climate: 'Tropical rainforest',
-    description: '最受欢迎的大型室内棕榈之一。羽状叶片优雅，空气加湿效果好。喜温暖湿润，叶尖褐变常见。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 82
   },
   {
-    id: 'sp023', name: '棕竹', name_en: 'Lady Palm', scientific_name: 'Rhapis excelsa',
+    id: 'sp023', name: "Lady Palm", name_en: "Lady Palm", scientific_name: "Rhapis excelsa",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 200, width_min_cm: 40, width_max_cm: 100,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:35,
@@ -432,11 +432,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['division', 'seed'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['dark green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern China, Taiwan', native_climate: 'Subtropical forest',
-    description: '扇叶丛生棕榈，竹节状茎秆。极耐阴，适合暗角布置。生长缓慢，寿命长，是优秀的室内大型绿植。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 86
   },
   {
-    id: 'sp024', name: '肯蒂亚棕', name_en: 'Kentia Palm', scientific_name: 'Howea forsteriana',
+    id: 'sp024', name: "Kentia Palm", name_en: "Kentia Palm", scientific_name: "Howea forsteriana",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 250, width_min_cm: 50, width_max_cm: 120,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:55,
@@ -450,11 +450,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Lord Howe Island, Australia', native_climate: 'Subtropical island',
-    description: '维多利亚时代贵族棕榈，优雅耐阴。对光照和湿度适应力强，是经典的室内大型观赏棕榈。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 84
   },
   {
-    id: 'sp025', name: '美丽针葵', name_en: 'Pygmy Date Palm', scientific_name: 'Phoenix roebelenii',
+    id: 'sp025', name: "Pygmy Date Palm", name_en: "Pygmy Date Palm", scientific_name: "Phoenix roebelenii",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 50, height_max_cm: 150, width_min_cm: 40, width_max_cm: 100,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:45,
@@ -468,11 +468,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (Laos, Myanmar, Thailand, Vietnam)', native_climate: 'Tropical monsoon',
-    description: '小型羽叶棕榈，叶形柔美。比许多棕榈更耐光照，可在半日照条件下生长。冬季注意防寒。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 80
   },
   {
-    id: 'sp026', name: '国王椰', name_en: 'Majesty Palm', scientific_name: 'Ravenea rivularis',
+    id: 'sp026', name: "Majesty Palm", name_en: "Majesty Palm", scientific_name: "Ravenea rivularis",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 200, width_min_cm: 50, width_max_cm: 120,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:70,
@@ -486,11 +486,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow-white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Madagascar (southern riverbanks)', native_climate: 'Tropical riparian',
-    description: '大型羽状棕榈，叶片宽大伸展。喜欢充足水分和较高湿度，缺水下叶会迅速黄化。养护需持续保湿。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 72
   },
   {
-    id: 'sp027', name: '华盛顿棕', name_en: 'California Fan Palm', scientific_name: 'Washingtonia filifera',
+    id: 'sp027', name: "California Fan Palm", name_en: "California Fan Palm", scientific_name: "Washingtonia filifera",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 300, width_min_cm: 50, width_max_cm: 150,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:80,
@@ -504,11 +504,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southwestern USA (California, Arizona), Northwestern Mexico', native_climate: 'Arid to semi-arid subtropical',
-    description: '大型扇形棕榈，叶柄带刺。耐寒耐旱力极强，但室内受空间限制。老叶干枯下垂形成"棕裙"。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 65
   },
   {
-    id: 'sp028', name: '鱼尾葵', name_en: 'Fishtail Palm', scientific_name: 'Caryota mitis',
+    id: 'sp028', name: "Fishtail Palm", name_en: "Fishtail Palm", scientific_name: "Caryota mitis",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 200, width_min_cm: 40, width_max_cm: 120,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:40,
@@ -522,11 +522,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: true, flower_color:'green-white', flower_season:'summer', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (Myanmar to Philippines, Indonesia)', native_climate: 'Tropical rainforest',
-    description: '叶片形如鱼尾，丛生生长。果实含草酸钙晶体，有刺激性。喜温暖高湿环境，适合温室。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 70
   },
   {
-    id: 'sp029', name: '蒲葵', name_en: 'Chinese Fan Palm', scientific_name: 'Livistona chinensis',
+    id: 'sp029', name: "Chinese Fan Palm", name_en: "Chinese Fan Palm", scientific_name: "Livistona chinensis",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 50, height_max_cm: 180, width_min_cm: 50, width_max_cm: 140,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:60,
@@ -540,11 +540,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'yellow-white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern China, Taiwan, Southern Japan', native_climate: 'Subtropical to tropical',
-    description: '扇状叶片优雅下垂，叶柄有刺。幼株适合室内，可逐渐适应较明亮光照。耐寒性在棕榈中较强。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 78
   },
   {
-    id: 'sp030', name: '矮棕', name_en: 'Dwarf Palmetto', scientific_name: 'Sabal minor',
+    id: 'sp030', name: "Dwarf Palmetto", name_en: "Dwarf Palmetto", scientific_name: "Sabal minor",
     family: 'Arecaceae', category: 'palm',
     height_min_cm: 30, height_max_cm: 100, width_min_cm: 40, width_max_cm: 120,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:45,
@@ -558,11 +558,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'blue-green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southeastern USA (Texas to Florida, North to North Carolina)', native_climate: 'Subtropical to warm temperate',
-    description: '无茎丛生矮棕，叶片扇形蓝绿色。极耐寒（可耐-15°C），是少数能在温带室外越冬的棕榈。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 75
   },
   {
-    id: 'sp031', name: '琴叶榕·班比诺', name_en: 'Fiddle Leaf Fig Bambino', scientific_name: 'Ficus lyrata Bambino',
+    id: 'sp031', name: "Fiddle Leaf Fig Bambino", name_en: "Fiddle Leaf Fig Bambino", scientific_name: "Ficus lyrata Bambino",
     family: 'Moraceae', category: 'palm',
     height_min_cm: 30, height_max_cm: 100, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:30,
@@ -576,11 +576,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'air layering'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: false, flower_color:null, flower_season:null, foliage_color: ['dark green', 'glossy'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Western Africa (Cameroon to Sierra Leone)', native_climate: 'Tropical rainforest',
-    description: '琴叶榕矮生品种，叶片较小的提琴形。比标准琴叶榕更适合有限空间。忌频繁移动和突然环境变化。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 72
   },
   {
-    id: 'sp032', name: '龟背竹·泰国星座', name_en: 'Thai Constellation Monstera', scientific_name: 'Monstera Thai Constellation',
+    id: 'sp032', name: "Thai Constellation Monstera", name_en: "Thai Constellation Monstera", scientific_name: "Monstera Thai Constellation",
     family: 'Araceae', category: 'palm',
     height_min_cm: 30, height_max_cm: 120, width_min_cm: 30, width_max_cm: 80,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'climbing', leaf_size_cm:45,
@@ -594,11 +594,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'air layering'], common_pests:['mealybugs', 'scale', 'thrips'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green', 'cream-variegated'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Southern Mexico to Panama (cultivar)', native_climate: 'Tropical rainforest',
-    description: '稀有锦化龟背竹品种，叶片散布奶油色斑块如星空。需中等散射光保持锦化。价格较高，养护要求精细。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 70
   },
   {
-    id: 'sp033', name: '萨努多春羽', name_en: 'Xanadu Philodendron', scientific_name: 'Philodendron Xanadu',
+    id: 'sp033', name: "Xanadu Philodendron", name_en: "Xanadu Philodendron", scientific_name: "Philodendron Xanadu",
     family: 'Araceae', category: 'palm',
     height_min_cm: 30, height_max_cm: 80, width_min_cm: 40, width_max_cm: 100,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:25,
@@ -612,11 +612,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'division'], common_pests:['mealybugs', 'scale', 'thrips'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Brazil (Southeastern regions, cultivar)', native_climate: 'Tropical to subtropical',
-    description: '紧凑丛生春羽品种，深裂叶片边缘波浪状。株形饱满圆润，比普通春羽更适合室内桌面摆放。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 82
   },
   {
-    id: 'sp034', name: '白花天堂鸟', name_en: 'Giant Bird of Paradise', scientific_name: 'Strelitzia nicolai',
+    id: 'sp034', name: "Giant Bird of Paradise", name_en: "Giant Bird of Paradise", scientific_name: "Strelitzia nicolai",
     family: 'Strelitziaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 250, width_min_cm: 50, width_max_cm: 150,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:120,
@@ -630,11 +630,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'mealybugs'],
     flowering: true, flower_color:'white-blue', flower_season:'winter', foliage_color: ['green', 'grey-green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape, KwaZulu-Natal)', native_climate: 'Subtropical coastal',
-    description: '大型芭蕉状植物，叶片可长达2m。白色佛焰苞配蓝紫色花舌。室内不易开花，但叶片极具热带风情。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 72
   },
   {
-    id: 'sp035', name: '矮种香蕉', name_en: 'Dwarf Cavendish Banana', scientific_name: 'Musa acuminata Dwarf Cavendish',
+    id: 'sp035', name: "Dwarf Cavendish Banana", name_en: "Dwarf Cavendish Banana", scientific_name: "Musa acuminata Dwarf Cavendish",
     family: 'Musaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 200, width_min_cm: 60, width_max_cm: 150,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:120,
@@ -648,7 +648,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['suckers', 'division', 'seed'], common_pests:['aphids', 'spider mites', 'weevils'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (cultivar)', native_climate: 'Tropical',
-    description: '矮化香蕉品种，室内可结果（需充足光照和肥水）。叶片宽大舒展，生长迅速。是客厅视觉焦点植物。',
+    description: "Elegant palm, bright indirect light, consistent moisture.",
     human_friendly_score: 74
   },
 
@@ -656,7 +656,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
   // HERBS & EDIBLES (15 plants: sp036–sp050)
   // ═══════════════════════════════════════════════════════════════════════════
   {
-    id: 'sp036', name: '罗勒', name_en: 'Basil', scientific_name: 'Ocimum basilicum',
+    id: 'sp036', name: "Basil", name_en: "Basil", scientific_name: "Ocimum basilicum",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 15, height_max_cm: 60, width_min_cm: 15, width_max_cm: 45,
     growth_rate: 'fast', lifespan: 'annual', growth_habit: 'bushy', leaf_size_cm:5,
@@ -670,11 +670,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed', 'stem cutting'], common_pests:['aphids', 'slugs', 'japanese beetles'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'purple'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, spicy, anise-like',
     native_region: 'India, Southeast Asia', native_climate: 'Tropical',
-    description: '意大利菜必备香料，品种繁多。喜温暖和充足阳光（6h+）。及时摘心促进分枝，防止过早开花。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 82
   },
   {
-    id: 'sp037', name: '留兰香', name_en: 'Spearmint', scientific_name: 'Mentha spicata',
+    id: 'sp037', name: "Spearmint", name_en: "Spearmint", scientific_name: "Mentha spicata",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 30, height_max_cm: 60, width_min_cm: 30, width_max_cm: 90,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:5,
@@ -688,11 +688,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'stem cutting', 'runners'], common_pests:['aphids', 'spider mites', 'rust'],
     flowering: true, flower_color:'pink-white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'cool, refreshing',
     native_region: 'Europe, Mediterranean', native_climate: 'Temperate to Mediterranean',
-    description: '经典薄荷品种，味道清凉甜美。根系侵略性强，建议盆栽隔离。半阴环境也能良好生长。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 85
   },
   {
-    id: 'sp038', name: '胡椒薄荷', name_en: 'Peppermint', scientific_name: 'Mentha piperita',
+    id: 'sp038', name: "Peppermint", name_en: "Peppermint", scientific_name: "Mentha piperita",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 30, height_max_cm: 80, width_min_cm: 30, width_max_cm: 90,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:6,
@@ -706,11 +706,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'stem cutting', 'runners'], common_pests:['aphids', 'spider mites', 'rust'],
     flowering: true, flower_color:'pink-white', flower_season:'summer', foliage_color: ['dark green', 'purple-tinged'], air_purifying: false, pet_friendly: true, fragrance: 'strong, aromatic, cool, pungent mint',
     native_region: 'Europe (natural hybrid)', native_climate: 'Temperate',
-    description: '薄荷醇含量最高的薄荷品种。喜凉爽湿润环境，泡茶调酒首选香草。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 83
   },
   {
-    id: 'sp039', name: '迷迭香', name_en: 'Rosemary', scientific_name: 'Rosmarinus officinalis',
+    id: 'sp039', name: "Rosemary", name_en: "Rosemary", scientific_name: "Rosmarinus officinalis",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 20, height_max_cm: 80, width_min_cm: 20, width_max_cm: 60,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:3,
@@ -724,11 +724,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['powdery mildew', 'spider mites', 'whitefly'],
     flowering: true, flower_color:'blue-purple', flower_season:'spring', foliage_color: ['grey-green', 'needle-like'], air_purifying: false, pet_friendly: true, fragrance: 'pine-like',
     native_region: 'Mediterranean region', native_climate: 'Mediterranean (semi-arid)',
-    description: '地中海香草代表，耐旱怕涝。室内养护需保证充足光照和良好通风。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 78
   },
   {
-    id: 'sp040', name: '百里香', name_en: 'Thyme', scientific_name: 'Thymus vulgaris',
+    id: 'sp040', name: "Thyme", name_en: "Thyme", scientific_name: "Thymus vulgaris",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 10, height_max_cm: 30, width_min_cm: 20, width_max_cm: 45,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:2,
@@ -742,11 +742,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'division', 'seed'], common_pests:['spider mites', 'aphids'],
     flowering: true, flower_color:'pink-white', flower_season:'summer', foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: 'warm, spicy, earthy, slightly minty',
     native_region: 'Mediterranean region (Western)', native_climate: 'Mediterranean',
-    description: '葡萄状芳香小灌木，叶片细小。耐旱耐寒力强，怕积水。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 76
   },
   {
-    id: 'sp041', name: '药用鼠尾草', name_en: 'Common Sage', scientific_name: 'Salvia officinalis',
+    id: 'sp041', name: "Common Sage", name_en: "Common Sage", scientific_name: "Salvia officinalis",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 20, height_max_cm: 60, width_min_cm: 20, width_max_cm: 60,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:5,
@@ -760,11 +760,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['spider mites', 'whitefly', 'powdery mildew'],
     flowering: true, flower_color:'purple-blue', flower_season:'summer', foliage_color: ['grey-green', 'velvety'], air_purifying: false, pet_friendly: true, fragrance: 'warm, spicy, camphor, slightly bitter',
     native_region: 'Mediterranean region (Balkans)', native_climate: 'Mediterranean',
-    description: '灰绿色叶片带绒毛，烹饪和药用价值高。需全日照和排水良好的土壤。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 74
   },
   {
-    id: 'sp042', name: '牛至', name_en: 'Oregano', scientific_name: 'Origanum vulgare',
+    id: 'sp042', name: "Oregano", name_en: "Oregano", scientific_name: "Origanum vulgare",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 15, height_max_cm: 45, width_min_cm: 20, width_max_cm: 60,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:3,
@@ -778,11 +778,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'stem cutting', 'seed'], common_pests:['spider mites', 'aphids'],
     flowering: true, flower_color:'pink', flower_season:'summer', foliage_color: ['green', 'dark green'], air_purifying: false, pet_friendly: true, fragrance: 'pungent',
     native_region: 'Mediterranean region, Western Eurasia', native_climate: 'Mediterranean to temperate',
-    description: '披萨草原料之一，干燥后风味更浓。喜阳光充足和温暖干燥环境。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 73
   },
   {
-    id: 'sp043', name: '欧芹', name_en: 'Parsley', scientific_name: 'Petroselinum crispum',
+    id: 'sp043', name: "Parsley", name_en: "Parsley", scientific_name: "Petroselinum crispum",
     family: 'Apiaceae', category: 'herb',
     height_min_cm: 15, height_max_cm: 45, width_min_cm: 15, width_max_cm: 35,
     growth_rate: 'moderate', lifespan: 'biennial', growth_habit: 'bushy', leaf_size_cm:8,
@@ -796,11 +796,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'swallowtail caterpillars', 'slugs'],
     flowering: true, flower_color:'yellow-green', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'fresh, citrusy, grassy, slightly peppery',
     native_region: 'Mediterranean region (Sardinia, Lebanon)', native_climate: 'Mediterranean',
-    description: '两年生香草（常作一年生栽培）。种子发芽慢需耐心。需保持土壤湿润，定期收割促进新叶生长。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 80
   },
   {
-    id: 'sp044', name: '香菜', name_en: 'Coriander / Cilantro', scientific_name: 'Coriandrum sativum',
+    id: 'sp044', name: "Coriander / Cilantro", name_en: "Coriander / Cilantro", scientific_name: "Coriandrum sativum",
     family: 'Apiaceae', category: 'herb',
     height_min_cm: 15, height_max_cm: 50, width_min_cm: 10, width_max_cm: 30,
     growth_rate: 'fast', lifespan: 'annual', growth_habit: 'upright', leaf_size_cm:8,
@@ -814,11 +814,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'spider mites'],
     flowering: true, flower_color:'white-pink', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'pungent, citrusy, soapy (to some)',
     native_region: 'Southern Europe, North Africa, Western Asia', native_climate: 'Mediterranean to temperate',
-    description: '又称芫荽，叶片和种子皆可食用。喜凉爽环境，高温易抽薹。可分批播种持续收获。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 68
   },
   {
-    id: 'sp045', name: '细香葱', name_en: 'Chives', scientific_name: 'Allium schoenoprasum',
+    id: 'sp045', name: "Chives", name_en: "Chives", scientific_name: "Allium schoenoprasum",
     family: 'Amaryllidaceae', category: 'herb',
     height_min_cm: 15, height_max_cm: 35, width_min_cm: 15, width_max_cm: 40,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -832,11 +832,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'seed'], common_pests:['thrips', 'onion flies', 'aphids'],
     flowering: true, flower_color:'purple', flower_season:'spring', foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: 'mild onion',
     native_region: 'Europe, Asia, North America (circumboreal)', native_climate: 'Temperate to subarctic',
-    description: '多年生草本，从基部收割可多次再生。紫色花球可食用。耐寒力强，可室外越冬。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 82
   },
   {
-    id: 'sp046', name: '薰衣草', name_en: 'English Lavender', scientific_name: 'Lavandula angustifolia',
+    id: 'sp046', name: "English Lavender", name_en: "English Lavender", scientific_name: "Lavandula angustifolia",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 20, height_max_cm: 60, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:4,
@@ -850,11 +850,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['spider mites', 'whitefly', 'root rot'],
     flowering: true, flower_color:'purple-blue', flower_season:'summer', foliage_color: ['grey-green', 'silvery'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, floral, calming lavender',
     native_region: 'Mediterranean (France, Italy, Spain)', native_climate: 'Mediterranean',
-    description: '真薰衣草，芳香浓郁。室内养护通风最关键，宜浅盆栽种。全日照最佳，土壤忌积水。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 76
   },
   {
-    id: 'sp047', name: '甜叶菊', name_en: 'Stevia', scientific_name: 'Stevia rebaudiana',
+    id: 'sp047', name: "Stevia", name_en: "Stevia", scientific_name: "Stevia rebaudiana",
     family: 'Asteraceae', category: 'herb',
     height_min_cm: 20, height_max_cm: 50, width_min_cm: 15, width_max_cm: 40,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:6,
@@ -868,11 +868,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['stem cutting', 'seed', 'division'], common_pests:['aphids', 'whitefly', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, mild herbal',
     native_region: 'Paraguay, Brazil (South America)', native_climate: 'Subtropical to tropical highland',
-    description: '天然零卡甜味剂，叶片甜度是蔗糖的200-300倍。喜温暖湿润环境。摘心促进分枝提高产量。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 78
   },
   {
-    id: 'sp048', name: '香蜂草', name_en: 'Lemon Balm', scientific_name: 'Melissa officinalis',
+    id: 'sp048', name: "Lemon Balm", name_en: "Lemon Balm", scientific_name: "Melissa officinalis",
     family: 'Lamiaceae', category: 'herb',
     height_min_cm: 20, height_max_cm: 60, width_min_cm: 25, width_max_cm: 60,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:5,
@@ -886,11 +886,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'stem cutting', 'seed'], common_pests:['spider mites', 'powdery mildew'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'strong lemon',
     native_region: 'Southern Europe, Mediterranean region', native_climate: 'Mediterranean to temperate',
-    description: '柠檬香气浓郁的薄荷属植物，泡茶安神助眠。生长迅速需定期修剪。半阴环境也能很好生长。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 84
   },
   {
-    id: 'sp049', name: '柠檬草', name_en: 'Lemongrass', scientific_name: 'Cymbopogon citratus',
+    id: 'sp049', name: "Lemongrass", name_en: "Lemongrass", scientific_name: "Cymbopogon citratus",
     family: 'Poaceae', category: 'herb',
     height_min_cm: 30, height_max_cm: 100, width_min_cm: 20, width_max_cm: 50,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:60,
@@ -904,11 +904,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'stem cutting'], common_pests:['spider mites', 'rust'],
     flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: 'strong lemon',
     native_region: 'Southeast Asia (Sri Lanka, India, Thailand)', native_climate: 'Tropical monsoon',
-    description: '东南亚料理常用香料，茎秆可泡茶。喜高温高湿，对低温敏感。丛生分蘖，定期分株更新。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 76
   },
   {
-    id: 'sp050', name: '月桂', name_en: 'Bay Laurel', scientific_name: 'Laurus nobilis',
+    id: 'sp050', name: "Bay Laurel", name_en: "Bay Laurel", scientific_name: "Laurus nobilis",
     family: 'Lauraceae', category: 'herb',
     height_min_cm: 30, height_max_cm: 150, width_min_cm: 20, width_max_cm: 80,
     growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:8,
@@ -922,11 +922,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['scale', 'spider mites', 'psyllids'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['dark green', 'glossy'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, aromatic, bay spice',
     native_region: 'Mediterranean region', native_climate: 'Mediterranean',
-    description: '香料月桂叶的来源。干燥后风味更佳。生长缓慢但寿命极长，可塑形为盆栽小树。耐轻度修剪。',
+    description: "Aromatic culinary herb, bright light, well-drained soil.",
     human_friendly_score: 74
   },
 	{
-		id: 'sp051', name: '莳萝', name_en: 'Dill', scientific_name: 'Anethum graveolens',
+		id: 'sp051', name: "Dill", name_en: "Dill", scientific_name: "Anethum graveolens",
 		family: 'Apiaceae', category: 'herb',
 		height_min_cm: 20, height_max_cm: 60, width_min_cm: 15, width_max_cm: 40,
 		growth_rate: 'fast', lifespan: 'annual', growth_habit: 'upright', leaf_size_cm:15,
@@ -940,11 +940,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'spider mites', 'swallowtail caterpillars'],
 		flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'blue-green'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, anise-like',
 		native_region: 'Eastern Mediterranean, Southern Russia', native_climate: 'Mediterranean to temperate',
-		description: '羽状细叶清香略甜，适合搭配鱼类和酸奶油。喜凉爽环境，高温易抽薹。需全日照或半日照。',
+		description: "Aromatic culinary herb, bright light, well-drained soil.",
 		human_friendly_score: 76
 	},
 	{
-		id: 'sp052', name: '龙蒿', name_en: 'French Tarragon', scientific_name: 'Artemisia dracunculus',
+		id: 'sp052', name: "French Tarragon", name_en: "French Tarragon", scientific_name: "Artemisia dracunculus",
 		family: 'Asteraceae', category: 'herb',
 		height_min_cm: 30, height_max_cm: 80, width_min_cm: 20, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:6,
@@ -958,11 +958,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'division'], common_pests:['spider mites', 'powdery mildew', 'rust'],
 		flowering: true, flower_color:'green-white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like',
 		native_region: 'Southern Europe, Western Asia', native_climate: 'Mediterranean to temperate',
-		description: '法国料理四大香草之一，有甘草甜香。需排水良好土壤，不宜过度浇水。扦插繁殖（种子不纯）。',
+		description: "Aromatic culinary herb, bright light, well-drained soil.",
 		human_friendly_score: 72
 	},
 	{
-		id: 'sp053', name: '柠檬马鞭草', name_en: 'Lemon Verbena', scientific_name: 'Aloysia citrodora',
+		id: 'sp053', name: "Lemon Verbena", name_en: "Lemon Verbena", scientific_name: "Aloysia citrodora",
 		family: 'Verbenaceae', category: 'herb',
 		height_min_cm: 30, height_max_cm: 120, width_min_cm: 20, width_max_cm: 60,
 		growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:7,
@@ -976,11 +976,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['whitefly', 'spider mites'],
 		flowering: true, flower_color:'white-purple', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'strong, aromatic, sweet lemon',
 		native_region: 'Argentina, Chile, Peru', native_climate: 'Subtropical to temperate',
-		description: '柠檬香气最浓郁的香草之一，泡茶或甜点调味。冬季落叶休眠。喜全日照，耐轻度干旱。',
+		description: "Aromatic culinary herb, bright light, well-drained soil.",
 		human_friendly_score: 78
 	},
 	{
-		id: 'sp054', name: '罗马洋甘菊', name_en: 'Roman Chamomile', scientific_name: 'Chamaemelum nobile',
+		id: 'sp054', name: "Roman Chamomile", name_en: "Roman Chamomile", scientific_name: "Chamaemelum nobile",
 		family: 'Asteraceae', category: 'herb',
 		height_min_cm: 10, height_max_cm: 30, width_min_cm: 20, width_max_cm: 45,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'trailing', leaf_size_cm:4,
@@ -994,11 +994,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'seed'], common_pests:['aphids', 'spider mites', 'thrips'],
 		flowering: true, flower_color:'white-yellow', flower_season:'summer', foliage_color: ['green', 'finely divided'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, apple-like',
 		native_region: 'Western Europe (Belgium, France, Portugal)', native_climate: 'Temperate',
-		description: '葡萄状地被香草，白色雏菊状花有苹果香。泡茶安神助眠。喜凉爽环境和排水良好的土壤。',
+		description: "Aromatic culinary herb, bright light, well-drained soil.",
 		human_friendly_score: 80
 	},
 	{
-		id: 'sp055', name: '马郁兰', name_en: 'Sweet Marjoram', scientific_name: 'Origanum majorana',
+		id: 'sp055', name: "Sweet Marjoram", name_en: "Sweet Marjoram", scientific_name: "Origanum majorana",
 		family: 'Lamiaceae', category: 'herb',
 		height_min_cm: 15, height_max_cm: 40, width_min_cm: 20, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'bushy', leaf_size_cm:2,
@@ -1012,11 +1012,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['spider mites', 'whitefly', 'aphids'],
 		flowering: true, flower_color:'white-pink', flower_season:'summer', foliage_color: ['grey-green', 'soft'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, floral, slightly spicy',
 		native_region: 'Mediterranean region (Cyprus, Turkey)', native_climate: 'Mediterranean',
-		description: '牛至的甜味近亲，香气柔和不辛辣。适合鸡肉和蔬菜调味。喜全日照，室内需充足光照。',
+		description: "Aromatic culinary herb, bright light, well-drained soil.",
 		human_friendly_score: 74
 	},
 	{
-		id: 'sp056', name: '波士顿蕨', name_en: 'Boston Fern', scientific_name: 'Nephrolepis exaltata Bostoniensis',
+		id: 'sp056', name: "Boston Fern", name_en: "Boston Fern", scientific_name: "Nephrolepis exaltata Bostoniensis",
 		family: 'Nephrolepidaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 50, width_min_cm: 30, width_max_cm: 80,
 		growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:35,
@@ -1030,11 +1030,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'runners', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
 		native_region: 'Central America, Caribbean', native_climate: 'Tropical rainforest understory',
-		description: '经典室内蕨类，悬垂盆栽效果极佳。需经常喷水保持高湿。空气净化能力强。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 85
 	},
 	{
-		id: 'sp057', name: '铁线蕨', name_en: 'Maidenhair Fern', scientific_name: 'Adiantum capillus-veneris',
+		id: 'sp057', name: "Maidenhair Fern", name_en: "Maidenhair Fern", scientific_name: "Adiantum capillus-veneris",
 		family: 'Pteridaceae', category: 'fern',
 		height_min_cm: 15, height_max_cm: 40, width_min_cm: 15, width_max_cm: 45,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:15,
@@ -1048,11 +1048,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'challenging', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['spider mites', 'scale', 'thrips'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'light green'], air_purifying: true, pet_friendly: true, fragrance: null,
 		native_region: 'Temperate and tropical regions worldwide', native_climate: 'Temperate to tropical',
-		description: '叶片纤细如发丝，黑色叶柄优雅。养护难度高，需持续高湿度和纯净水灌溉。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 70
 	},
 	{
-		id: 'sp058', name: '鸟巢蕨', name_en: 'Bird\'s Nest Fern', scientific_name: 'Asplenium nidus',
+		id: 'sp058', name: "Bird's Nest Fern", name_en: "Bird's Nest Fern", scientific_name: "Asplenium nidus",
 		family: 'Aspleniaceae', category: 'fern',
 		height_min_cm: 30, height_max_cm: 80, width_min_cm: 30, width_max_cm: 80,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'rosette', leaf_size_cm:50,
@@ -1066,11 +1066,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['spores', 'division'], common_pests:['scale', 'mealybugs', 'slugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
 		native_region: 'Southeast Asia, Polynesia, Australia', native_climate: 'Tropical rainforest',
-		description: '叶片波浪形如鸟巢，有光泽的鲜绿色。比多数蕨类耐旱，适合浴室环境。浇水避免淋入叶心。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 82
 	},
 	{
-		id: 'sp059', name: '鹿角蕨', name_en: 'Staghorn Fern', scientific_name: 'Platycerium bifurcatum',
+		id: 'sp059', name: "Staghorn Fern", name_en: "Staghorn Fern", scientific_name: "Platycerium bifurcatum",
 		family: 'Polypodiaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 60, width_min_cm: 30, width_max_cm: 80,
 		growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:30,
@@ -1084,11 +1084,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['offsets', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Australia, New Guinea, New Caledonia', native_climate: 'Tropical to subtropical',
-		description: '形如鹿角的附生蕨类，可壁挂栽培。有两种叶型：基部的营养叶和上方的孢子叶。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 76
 	},
 	{
-		id: 'sp060', name: '白边凤尾蕨', name_en: 'Cretan Brake Fern', scientific_name: 'Pteris cretica',
+		id: 'sp060', name: "Cretan Brake Fern", name_en: "Cretan Brake Fern", scientific_name: "Pteris cretica",
 		family: 'Pteridaceae', category: 'fern',
 		height_min_cm: 15, height_max_cm: 45, width_min_cm: 15, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -1102,11 +1102,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'white-variegated'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Southern Europe, Asia, Africa (worldwide distribution)', native_climate: 'Temperate to subtropical',
-	 description: '斑叶品种银白绿相间。比其他蕨类更耐低湿和少光环境，适合室内盆栽新手。',
+	 description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 80
 	},
 	{
-		id: 'sp061', name: '蓝星蕨', name_en: 'Blue Star Fern', scientific_name: 'Polypodium aureum',
+		id: 'sp061', name: "Blue Star Fern", name_en: "Blue Star Fern", scientific_name: "Polypodium aureum",
 		family: 'Polypodiaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 50, width_min_cm: 20, width_max_cm: 60,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:30,
@@ -1120,11 +1120,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['blue-green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Central and South America', native_climate: 'Tropical to subtropical',
-		description: '叶片呈独特的蓝绿色调，直立羽状。根茎匍匐覆盖白粉。比其他蕨类更耐旱，养护较简单。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 78
 	},
 	{
-		id: 'sp062', name: '兔脚蕨', name_en: 'Rabbit\'s Foot Fern', scientific_name: 'Davallia fejeensis',
+		id: 'sp062', name: "Rabbit's Foot Fern", name_en: "Rabbit's Foot Fern", scientific_name: "Davallia fejeensis",
 		family: 'Davalliaceae', category: 'fern',
 		height_min_cm: 15, height_max_cm: 40, width_min_cm: 20, width_max_cm: 60,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -1138,11 +1138,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'slugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Fiji, New Caledonia, Vanuatu', native_climate: 'Tropical island',
-		description: '毛茸茸的根茎露出土面形如兔脚，观赏性强。适合浅盆栽种或附生板植。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 74
 	},
 	{
-		id: 'sp063', name: '鳄鱼蕨', name_en: 'Crocodile Fern', scientific_name: 'Microsorum musifolium',
+		id: 'sp063', name: "Crocodile Fern", name_en: "Crocodile Fern", scientific_name: "Microsorum musifolium",
 		family: 'Polypodiaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 50, width_min_cm: 20, width_max_cm: 50,
 		growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:35,
@@ -1156,11 +1156,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Southeast Asia (Thailand, Malaysia, Indonesia)', native_climate: 'Tropical rainforest',
-		description: '叶片表面有鳄鱼皮般的凹凸纹理，独特有趣。附生蕨类，适合板植或高湿环境。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 72
 	},
 	{
-		id: 'sp064', name: '吉利蕨', name_en: 'Dwarf Tree Fern', scientific_name: 'Blechnum gibbum',
+		id: 'sp064', name: "Dwarf Tree Fern", name_en: "Dwarf Tree Fern", scientific_name: "Blechnum gibbum",
 		family: 'Blechnaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 80, width_min_cm: 20, width_max_cm: 60,
 		growth_rate: 'slow', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:45,
@@ -1174,11 +1174,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bronze-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'New Caledonia', native_climate: 'Tropical island',
-		description: '迷你树蕨外观，新叶为铜红色。直立生长有小型树干，是室内蕨类中少有的树形品种。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 74
 	},
 	{
-		id: 'sp065', name: '红盖鳞毛蕨', name_en: 'Autumn Fern', scientific_name: 'Dryopteris erythrosora',
+		id: 'sp065', name: "Autumn Fern", name_en: "Autumn Fern", scientific_name: "Dryopteris erythrosora",
 		family: 'Dryopteridaceae', category: 'fern',
 		height_min_cm: 20, height_max_cm: 60, width_min_cm: 20, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:30,
@@ -1192,11 +1192,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'slugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['copper-red', 'orange', 'green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'East Asia (China, Japan, Korea, Philippines)', native_climate: 'Temperate to subtropical',
-		description: '新叶铜红色至橙红色，后转为绿色。是蕨类中少有的多色品种。耐寒力在蕨类中突出。',
+		description: "Lush fern, high humidity, indirect light.",
 		human_friendly_score: 76
 	},
 	{
-		id: 'sp066', name: '纸莎草', name_en: 'Papyrus', scientific_name: 'Cyperus papyrus',
+		id: 'sp066', name: "Papyrus", name_en: "Papyrus", scientific_name: "Cyperus papyrus",
 		family: 'Cyperaceae', category: 'aquatic',
 		height_min_cm: 60, height_max_cm: 200, width_min_cm: 30, width_max_cm: 100,
 		growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:80,
@@ -1210,11 +1210,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'seed'], common_pests:['aphids', 'spider mites', 'whitefly'],
 		flowering: true, flower_color:'green-brown', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Africa (Nile region)', native_climate: 'Tropical wetland',
-		description: '古埃及造纸原料，伞形花序优美。根部需长期浸水，可水培或湿地栽培。需大空间。',
+		description: "Aquatic plant for water gardens, full sun.",
 		human_friendly_score: 70
 	},
 	{
-		id: 'sp067', name: '伞草', name_en: 'Umbrella Plant', scientific_name: 'Cyperus alternifolius',
+		id: 'sp067', name: "Umbrella Plant", name_en: "Umbrella Plant", scientific_name: "Cyperus alternifolius",
 		family: 'Cyperaceae', category: 'aquatic',
 		height_min_cm: 30, height_max_cm: 100, width_min_cm: 20, width_max_cm: 60,
 		growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -1228,11 +1228,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'stem cutting'], common_pests:['aphids', 'spider mites'],
 		flowering: true, flower_color:'green-brown', flower_season:'summer', foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Madagascar', native_climate: 'Tropical wetland',
-		description: '伞形苞叶如风车展开，可水培或半水培。生长迅速易繁殖。适合室内水景装饰。',
+		description: "Aquatic plant for water gardens, full sun.",
 		human_friendly_score: 78
 	},
 	{
-		id: 'sp068', name: '菖蒲', name_en: 'Sweet Flag', scientific_name: 'Acorus calamus',
+		id: 'sp068', name: "Sweet Flag", name_en: "Sweet Flag", scientific_name: "Acorus calamus",
 		family: 'Acoraceae', category: 'aquatic',
 		height_min_cm: 30, height_max_cm: 80, width_min_cm: 15, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:60,
@@ -1246,11 +1246,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'seed'], common_pests:['aphids', 'spider mites'],
 		flowering: true, flower_color:'yellow-green', flower_season:'spring', foliage_color: ['green', 'yellow-green'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like',
 		native_region: 'Eurasia, North America (circumboreal)', native_climate: 'Temperate to boreal wetland',
-		description: '芳香湿地植物，根茎有药用价值。可浅水栽培（水深5-15cm）。耐寒性强。叶形似鸢尾。',
+		description: "Aquatic plant for water gardens, full sun.",
 		human_friendly_score: 74
 	},
 	{
-		id: 'sp069', name: '马蹄莲', name_en: 'Calla Lily', scientific_name: 'Zantedeschia aethiopica',
+		id: 'sp069', name: "Calla Lily", name_en: "Calla Lily", scientific_name: "Zantedeschia aethiopica",
 		family: 'Araceae', category: 'aquatic',
 		height_min_cm: 30, height_max_cm: 80, width_min_cm: 20, width_max_cm: 50,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:25,
@@ -1264,11 +1264,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'seed'], common_pests:['aphids', 'spider mites', 'slugs'],
 		flowering: true, flower_color:'white, pink, yellow', flower_season:'spring-summer', foliage_color: ['dark green', 'glossy'], air_purifying: false, pet_friendly: false, fragrance: 'mild, pleasant',
 		native_region: 'South Africa', native_climate: 'Subtropical wetland',
-		description: '白色佛焰苞优雅，可水培或湿地栽培。喜凉爽湿润环境。休眠期减少浇水。全株有毒需注意。',
+		description: "Aquatic plant for water gardens, full sun.",
 		human_friendly_score: 68
 	},
 	{
-		id: 'sp070', name: '矮睡莲', name_en: 'Dwarf Water Lily', scientific_name: 'Nymphaea spp. (dwarf cultivars)',
+		id: 'sp070', name: "Dwarf Water Lily", name_en: "Dwarf Water Lily", scientific_name: "Nymphaea spp. (dwarf cultivars)",
 		family: 'Nymphaeaceae', category: 'aquatic',
 		height_min_cm: 5, height_max_cm: 15, width_min_cm: 30, width_max_cm: 80,
 		growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'clumping', leaf_size_cm:10,
@@ -1282,7 +1282,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'seed', 'tubers'], common_pests:['aphids', 'spider mites', 'water lily beetles'],
 		flowering: true, flower_color:'white, pink, red, yellow', flower_season:'summer', foliage_color: ['green', 'red-tinged'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like',
 		native_region: 'Temperate and tropical regions worldwide', native_climate: 'Temperate to tropical aquatic',
-		description: '小型睡莲品种适合室内水景容器栽培。需静水和充足日照（6h+）。冬季休眠越冬。',
+		description: "Aquatic plant for water gardens, full sun.",
 		human_friendly_score: 65
 	},
 ];
