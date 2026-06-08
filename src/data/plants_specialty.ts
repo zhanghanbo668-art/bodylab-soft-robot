@@ -32,7 +32,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'seed'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'yellow-orange', flower_season:'summer', foliage_color: ['green', 'grey-green'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Arabian Peninsula', native_climate: 'Arid tropical',
-    description: '芦荟凝胶具有药用价值，可用于护肤和烫伤处理。耐旱性强，适合新手养护。需充足光照，Water宁干勿湿。冬季减少Water频率。',
+    description: '芦荟凝胶具有药用价值，可用于护肤和烫伤处理。耐旱性强，适合新手养护。需充足光照，浇水宁干勿湿。冬季减少浇水频率。',
     human_friendly_score: 90
   },
   {
@@ -50,7 +50,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale', 'spider mites'],
     flowering: true, flower_color:'white-pink', flower_season:'spring', foliage_color: ['green', 'green-yellow'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '翡翠木/金钱树，寓意招财进宝。树形Succulent，老桩盆景效果极佳。喜充足光照，可全日照。冬季休眠期少Water。',
+    description: '翡翠木/金钱树，寓意招财进宝。树形多肉，老桩盆景效果极佳。喜充足光照，可全日照。冬季休眠期少浇水。',
     human_friendly_score: 85
   },
   {
@@ -68,7 +68,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['leaf cutting', 'offsets', 'seed'], common_pests:['mealybugs', 'aphids'],
     flowering: true, flower_color:'pink-yellow', flower_season:'spring', foliage_color: ['blue-green', 'pink-tipped'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico (Hidalgo, Veracruz)', native_climate: 'Semi-arid highland',
-    description: '经典蓝色月影，莲座形态完美。叶片覆白粉，充分光照下叶尖泛粉红。耐旱，夏季休眠需控制Water。',
+    description: '经典蓝色月影，莲座形态完美。叶片覆白粉，充分光照下叶尖泛粉红。耐旱，夏季休眠需控制浇水。',
     human_friendly_score: 80
   },
   {
@@ -86,7 +86,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['leaf cutting', 'offsets', 'seed'], common_pests:['mealybugs', 'aphids'],
     flowering: true, flower_color:'pink-orange', flower_season:'spring', foliage_color: ['purple-grey', 'pink'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico (hybrid cultivar)', native_climate: 'Semi-arid highland',
-    description: '经典杂交品，叶片呈梦幻紫粉色。莲座直径可达20cm。需充足光照以保持色彩，缺光易徒长变绿。',
+    description: '经典杂交品种，叶片呈梦幻紫粉色。莲座直径可达20cm。需充足光照以保持色彩，缺光易徒长变绿。',
     human_friendly_score: 80
   },
   {
@@ -104,7 +104,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green', 'white-striped'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '叶片有白色条纹突起，形如斑马纹。相比其他Succulent更耐阴，适合Indoor散射光环境。根系浅，宜用浅盆栽。',
+    description: '叶片有白色条纹突起，形如斑马纹。相比其他多肉更耐阴，适合室内散射光环境。根系浅，宜用浅盆栽种。',
     human_friendly_score: 82
   },
   {
@@ -122,7 +122,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['translucent green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape)', native_climate: 'Subtropical (semi-arid)',
-    description: '叶片顶端透明如水晶，通过"窗面"进行光合作用。比一般Succulent更耐阴，忌暴晒。放在朝东窗台最适宜。',
+    description: '叶片顶端透明如水晶，通过"窗面"进行光合作用。比一般多肉更耐阴，忌暴晒。放在朝东窗台最适宜。',
     human_friendly_score: 83
   },
   {
@@ -140,7 +140,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'aphids', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'spring', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Southwest Africa (Namibia, Cape Province)', native_climate: 'Subtropical (semi-arid)',
-    description: '珠串般垂吊生长，叶片形如绿色豌豆。喜明亮散射光，忌暴晒。Water需注意不要淋湿叶片，易腐烂。',
+    description: '珠串般垂吊生长，叶片形如绿色豌豆。喜明亮散射光，忌暴晒。浇水需注意不要淋湿叶片，易腐烂。',
     human_friendly_score: 75
   },
   {
@@ -176,7 +176,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'leaf cutting'], common_pests:['mealybugs', 'scale'],
     flowering: true, flower_color:'yellow-brown', flower_season:'summer', foliage_color: ['grey-green', 'brown-tipped'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Madagascar', native_climate: 'Tropical (semi-arid)',
-    description: '叶片覆白色绒毛，顶端有褐色斑点，形似熊猫耳朵。忌水沾叶面，需从底部Water。充足光照下叶尖褐色更明显。',
+    description: '叶片覆白色绒毛，顶端有褐色斑点，形似熊猫耳朵。忌水沾叶面，需从底部浇水。充足光照下叶尖褐色更明显。',
     human_friendly_score: 78
   },
   {
@@ -212,7 +212,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'expert', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['mealybugs', 'scale', 'root rot'],
     flowering: true, flower_color:'yellow, white', flower_season:'fall', foliage_color: ['grey', 'brown', 'cream', 'mottled'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southern Africa (Namibia, South Africa, Botswana)', native_climate: 'Arid to hyper-arid',
-    description: '拟态卵石的Succulent奇观。every 年蜕皮一次，秋季开雏菊状花朵。Water周期需严格控管，夏季休眠断水，冬季StopWater。',
+    description: '拟态卵石的多肉奇观。每年蜕皮一次，秋季开雏菊状花朵。浇水周期需严格控管，夏季休眠断水，冬季停止浇水。',
     human_friendly_score: 55
   },
   {
@@ -230,7 +230,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'seed'], common_pests:['mealybugs', 'scale'],
     flowering: false, flower_color:null, flower_season:null, foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Central Africa (Cameroon to Gabon)', native_climate: 'Tropical (semi-arid)',
-    description: '三棱状茎干如蜡烛，生长迅速。株形呈柱状向上，适合大型Indoor空间。乳汁有毒，需注意防护。',
+    description: '三棱状茎干如蜡烛，生长迅速。株形呈柱状向上，适合大型室内空间。乳汁有毒，需注意防护。',
     human_friendly_score: 55
   },
   {
@@ -284,7 +284,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs', 'spider mites'],
     flowering: true, flower_color:'pink, red, white', flower_season:'spring-summer', foliage_color: ['green'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Mexico, Caribbean, Central America', native_climate: 'Arid to semi-arid',
-    description: '小型球状仙人掌，Top开小花呈冠冕状。易生侧芽形成群生。品丰富，刺形和花色多样。',
+    description: '小型球状仙人掌，顶部开小花呈冠冕状。易生侧芽形成群生。品种丰富，刺形和花色多样。',
     human_friendly_score: 65
   },
   {
@@ -302,7 +302,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['offsets', 'seed'], common_pests:['scale', 'mealybugs'],
     flowering: true, flower_color:'pink', flower_season:'summer', foliage_color: ['red', 'pink', 'orange', 'yellow'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'South America (Paraguay, Argentina)', native_climate: 'Subtropical',
-    description: '彩色球体仙人掌，因缺乏叶绿素需嫁接在绿色砧木上生长。Top彩球直径3-8cm。忌暴晒。',
+    description: '彩色球体仙人掌，因缺乏叶绿素需嫁接在绿色砧木上生长。顶部彩球直径3-8cm。忌暴晒。',
     human_friendly_score: 65
   },
   {
@@ -320,7 +320,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 4, propagation_methods:['seed'], common_pests:['scale', 'mealybugs', 'root rot'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'golden-spined'], air_purifying: false, pet_friendly: false, fragrance: null,
     native_region: 'Central Mexico (Hidalgo, Queretaro)', native_climate: 'Arid desert',
-    description: '金刺球仙人掌，经典仙人掌代表。生长缓慢但寿命极长。需全日照植，冬季低温休眠期断水。',
+    description: '金刺球仙人掌，经典仙人掌代表。生长缓慢但寿命极长。需全日照种植，冬季低温休眠期断水。',
     human_friendly_score: 62
   },
   {
@@ -396,7 +396,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern Mexico, Guatemala', native_climate: 'Tropical rainforest understory',
-    description: '经典Indoor小型Palm，耐阴性强。适合桌面和Office室。对湿度有一定要求，叶尖易枯黄。',
+    description: '经典室内小型棕榈，耐阴性强。适合桌面和办公室。对湿度有一定要求，叶尖易枯黄。',
     human_friendly_score: 88
   },
   {
@@ -414,7 +414,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'yellow-green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Madagascar', native_climate: 'Tropical rainforest',
-    description: '最受欢迎的大型IndoorPalm之一。羽状叶片优雅，空气加湿效果好。喜温暖湿润，叶尖褐变常见。',
+    description: '最受欢迎的大型室内棕榈之一。羽状叶片优雅，空气加湿效果好。喜温暖湿润，叶尖褐变常见。',
     human_friendly_score: 82
   },
   {
@@ -432,7 +432,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['division', 'seed'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['dark green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern China, Taiwan', native_climate: 'Subtropical forest',
-    description: '扇叶丛生Palm，竹节状茎秆。极耐阴，适合暗角布置。生长缓慢，寿命长，是优秀的Indoor大型绿植。',
+    description: '扇叶丛生棕榈，竹节状茎秆。极耐阴，适合暗角布置。生长缓慢，寿命长，是优秀的室内大型绿植。',
     human_friendly_score: 86
   },
   {
@@ -450,7 +450,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Lord Howe Island, Australia', native_climate: 'Subtropical island',
-    description: '维多利亚时代贵族Palm，优雅耐阴。对光照和湿度适应力强，是经典的Indoor大型观赏Palm。',
+    description: '维多利亚时代贵族棕榈，优雅耐阴。对光照和湿度适应力强，是经典的室内大型观赏棕榈。',
     human_friendly_score: 84
   },
   {
@@ -468,7 +468,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: true, flower_color:'yellow', flower_season:'spring', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (Laos, Myanmar, Thailand, Vietnam)', native_climate: 'Tropical monsoon',
-    description: '小型羽叶Palm，叶形柔美。比许多Palm更耐光照，可在半日照条件下生长。冬季注意防寒。',
+    description: '小型羽叶棕榈，叶形柔美。比许多棕榈更耐光照，可在半日照条件下生长。冬季注意防寒。',
     human_friendly_score: 80
   },
   {
@@ -486,7 +486,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['spider mites', 'scale', 'mealybugs'],
     flowering: true, flower_color:'yellow-white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Madagascar (southern riverbanks)', native_climate: 'Tropical riparian',
-    description: '大型羽状Palm，叶片宽大伸展。喜欢充足水分和较高湿度，缺水下叶会迅速黄化。养护需持续保湿。',
+    description: '大型羽状棕榈，叶片宽大伸展。喜欢充足水分和较高湿度，缺水下叶会迅速黄化。养护需持续保湿。',
     human_friendly_score: 72
   },
   {
@@ -504,7 +504,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southwestern USA (California, Arizona), Northwestern Mexico', native_climate: 'Arid to semi-arid subtropical',
-    description: '大型扇形Palm，叶柄带刺。耐寒耐旱力极强，但Indoor受空间限制。老叶干枯下垂形成"棕裙"。',
+    description: '大型扇形棕榈，叶柄带刺。耐寒耐旱力极强，但室内受空间限制。老叶干枯下垂形成"棕裙"。',
     human_friendly_score: 65
   },
   {
@@ -522,7 +522,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: true, flower_color:'green-white', flower_season:'summer', foliage_color: ['green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (Myanmar to Philippines, Indonesia)', native_climate: 'Tropical rainforest',
-    description: '叶片形如鱼尾，丛生生长。果实含草酸钙晶体，有刺激性。喜温暖高湿环境，适合Greenhouse。',
+    description: '叶片形如鱼尾，丛生生长。果实含草酸钙晶体，有刺激性。喜温暖高湿环境，适合温室。',
     human_friendly_score: 70
   },
   {
@@ -540,7 +540,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'yellow-white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southern China, Taiwan, Southern Japan', native_climate: 'Subtropical to tropical',
-    description: '扇状叶片优雅下垂，叶柄有刺。幼株适合Indoor，可逐渐适应较明亮光照。耐寒性在Palm中较强。',
+    description: '扇状叶片优雅下垂，叶柄有刺。幼株适合室内，可逐渐适应较明亮光照。耐寒性在棕榈中较强。',
     human_friendly_score: 78
   },
   {
@@ -558,7 +558,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'blue-green'], air_purifying: false, pet_friendly: true, fragrance: null,
     native_region: 'Southeastern USA (Texas to Florida, North to North Carolina)', native_climate: 'Subtropical to warm temperate',
-    description: '无茎丛生矮棕，叶片扇形蓝绿色。极耐寒（可耐-15°C），是少数能在温带室外越冬的Palm。',
+    description: '无茎丛生矮棕，叶片扇形蓝绿色。极耐寒（可耐-15°C），是少数能在温带室外越冬的棕榈。',
     human_friendly_score: 75
   },
   {
@@ -576,7 +576,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'air layering'], common_pests:['scale', 'spider mites', 'mealybugs'],
     flowering: false, flower_color:null, flower_season:null, foliage_color: ['dark green', 'glossy'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Western Africa (Cameroon to Sierra Leone)', native_climate: 'Tropical rainforest',
-    description: '琴叶榕矮生品，叶片较小的提琴形。比标准琴叶榕更适合有限空间。忌频繁移动和突然环境变化。',
+    description: '琴叶榕矮生品种，叶片较小的提琴形。比标准琴叶榕更适合有限空间。忌频繁移动和突然环境变化。',
     human_friendly_score: 72
   },
   {
@@ -594,7 +594,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'air layering'], common_pests:['mealybugs', 'scale', 'thrips'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['dark green', 'cream-variegated'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Southern Mexico to Panama (cultivar)', native_climate: 'Tropical rainforest',
-    description: '稀有锦化龟背竹品，叶片散布奶油色斑块如星空。需中等散射光保持锦化。价格较高，养护要求精细。',
+    description: '稀有锦化龟背竹品种，叶片散布奶油色斑块如星空。需中等散射光保持锦化。价格较高，养护要求精细。',
     human_friendly_score: 70
   },
   {
@@ -612,11 +612,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'division'], common_pests:['mealybugs', 'scale', 'thrips'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: true, pet_friendly: false, fragrance: null,
     native_region: 'Brazil (Southeastern regions, cultivar)', native_climate: 'Tropical to subtropical',
-    description: '紧凑丛生春羽品，深裂叶片边缘波浪状。株形饱满圆润，比普通春羽更适合Indoor桌面摆放。',
+    description: '紧凑丛生春羽品种，深裂叶片边缘波浪状。株形饱满圆润，比普通春羽更适合室内桌面摆放。',
     human_friendly_score: 82
   },
   {
-    id: 'sp034', name: '白花d堂鸟', name_en: 'Giant Bird of Paradise', scientific_name: 'Strelitzia nicolai',
+    id: 'sp034', name: '白花天堂鸟', name_en: 'Giant Bird of Paradise', scientific_name: 'Strelitzia nicolai',
     family: 'Strelitziaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 250, width_min_cm: 50, width_max_cm: 150,
     growth_rate: 'moderate', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:120,
@@ -630,11 +630,11 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['seed', 'division'], common_pests:['scale', 'mealybugs'],
     flowering: true, flower_color:'white-blue', flower_season:'winter', foliage_color: ['green', 'grey-green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'South Africa (Eastern Cape, KwaZulu-Natal)', native_climate: 'Subtropical coastal',
-    description: '大型芭蕉状植物，叶片可长达2m。白色佛焰苞配蓝紫色花舌。Indoor不易开花，但叶片极具Tropical风情。',
+    description: '大型芭蕉状植物，叶片可长达2m。白色佛焰苞配蓝紫色花舌。室内不易开花，但叶片极具热带风情。',
     human_friendly_score: 72
   },
   {
-    id: 'sp035', name: '矮香蕉', name_en: 'Dwarf Cavendish Banana', scientific_name: 'Musa acuminata Dwarf Cavendish',
+    id: 'sp035', name: '矮种香蕉', name_en: 'Dwarf Cavendish Banana', scientific_name: 'Musa acuminata Dwarf Cavendish',
     family: 'Musaceae', category: 'palm',
     height_min_cm: 60, height_max_cm: 200, width_min_cm: 60, width_max_cm: 150,
     growth_rate: 'fast', lifespan: 'perennial', growth_habit: 'upright', leaf_size_cm:120,
@@ -648,7 +648,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['suckers', 'division', 'seed'], common_pests:['aphids', 'spider mites', 'weevils'],
     flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
     native_region: 'Southeast Asia (cultivar)', native_climate: 'Tropical',
-    description: '矮化香蕉品，Indoor可结果（需充足光照和肥水）。叶片宽大舒展，生长迅速。是客厅视觉焦点植物。',
+    description: '矮化香蕉品种，室内可结果（需充足光照和肥水）。叶片宽大舒展，生长迅速。是客厅视觉焦点植物。',
     human_friendly_score: 74
   },
 
@@ -670,7 +670,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed', 'stem cutting'], common_pests:['aphids', 'slugs', 'japanese beetles'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'purple'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, spicy, anise-like',
     native_region: 'India, Southeast Asia', native_climate: 'Tropical',
-    description: '意大利菜必备香料，品繁多。喜温暖和充足阳光（6h+）。及时摘心促进分枝，防止过早开花。',
+    description: '意大利菜必备香料，品种繁多。喜温暖和充足阳光（6h+）。及时摘心促进分枝，防止过早开花。',
     human_friendly_score: 82
   },
   {
@@ -688,7 +688,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'stem cutting', 'runners'], common_pests:['aphids', 'spider mites', 'rust'],
     flowering: true, flower_color:'pink-white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'cool, refreshing',
     native_region: 'Europe, Mediterranean', native_climate: 'Temperate to Mediterranean',
-    description: '经典薄荷品，味道清凉甜美。根系侵略性强，建议盆栽隔离。半阴环境也能良好生长。',
+    description: '经典薄荷品种，味道清凉甜美。根系侵略性强，建议盆栽隔离。半阴环境也能良好生长。',
     human_friendly_score: 85
   },
   {
@@ -706,7 +706,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'stem cutting', 'runners'], common_pests:['aphids', 'spider mites', 'rust'],
     flowering: true, flower_color:'pink-white', flower_season:'summer', foliage_color: ['dark green', 'purple-tinged'], air_purifying: false, pet_friendly: true, fragrance: 'strong, aromatic, cool, pungent mint',
     native_region: 'Europe (natural hybrid)', native_climate: 'Temperate',
-    description: '薄荷醇含量最高的薄荷品。喜凉爽湿润环境，泡茶调酒首选香草。',
+    description: '薄荷醇含量最高的薄荷品种。喜凉爽湿润环境，泡茶调酒首选香草。',
     human_friendly_score: 83
   },
   {
@@ -724,7 +724,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['powdery mildew', 'spider mites', 'whitefly'],
     flowering: true, flower_color:'blue-purple', flower_season:'spring', foliage_color: ['grey-green', 'needle-like'], air_purifying: false, pet_friendly: true, fragrance: 'pine-like',
     native_region: 'Mediterranean region', native_climate: 'Mediterranean (semi-arid)',
-    description: '地中海香草代表，耐旱怕涝。Indoor养护需保证充足光照和良好通风。',
+    description: '地中海香草代表，耐旱怕涝。室内养护需保证充足光照和良好通风。',
     human_friendly_score: 78
   },
   {
@@ -796,7 +796,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'swallowtail caterpillars', 'slugs'],
     flowering: true, flower_color:'yellow-green', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'fresh, citrusy, grassy, slightly peppery',
     native_region: 'Mediterranean region (Sardinia, Lebanon)', native_climate: 'Mediterranean',
-    description: '两年生香草（常作一年生栽培）。子发芽慢需耐心。需保持土壤湿润，定期收割促进新叶生长。',
+    description: '两年生香草（常作一年生栽培）。种子发芽慢需耐心。需保持土壤湿润，定期收割促进新叶生长。',
     human_friendly_score: 80
   },
   {
@@ -814,7 +814,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'spider mites'],
     flowering: true, flower_color:'white-pink', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'pungent, citrusy, soapy (to some)',
     native_region: 'Southern Europe, North Africa, Western Asia', native_climate: 'Mediterranean to temperate',
-    description: '又称芫荽，叶片和子皆可食用。喜凉爽环境，高温易抽薹。可分批播持续收获。',
+    description: '又称芫荽，叶片和种子皆可食用。喜凉爽环境，高温易抽薹。可分批播种持续收获。',
     human_friendly_score: 68
   },
   {
@@ -832,7 +832,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'seed'], common_pests:['thrips', 'onion flies', 'aphids'],
     flowering: true, flower_color:'purple', flower_season:'spring', foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: 'mild onion',
     native_region: 'Europe, Asia, North America (circumboreal)', native_climate: 'Temperate to subarctic',
-    description: '多年生Herb，从基部收割可多次再生。紫色花球可食用。耐寒力强，可室外越冬。',
+    description: '多年生草本，从基部收割可多次再生。紫色花球可食用。耐寒力强，可室外越冬。',
     human_friendly_score: 82
   },
   {
@@ -850,7 +850,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['spider mites', 'whitefly', 'root rot'],
     flowering: true, flower_color:'purple-blue', flower_season:'summer', foliage_color: ['grey-green', 'silvery'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, floral, calming lavender',
     native_region: 'Mediterranean (France, Italy, Spain)', native_climate: 'Mediterranean',
-    description: '真薰衣草，芳香浓郁。Indoor养护通风最关键，宜浅盆栽。全日照最佳，土壤忌积水。',
+    description: '真薰衣草，芳香浓郁。室内养护通风最关键，宜浅盆栽种。全日照最佳，土壤忌积水。',
     human_friendly_score: 76
   },
   {
@@ -868,7 +868,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
     difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['stem cutting', 'seed', 'division'], common_pests:['aphids', 'whitefly', 'spider mites'],
     flowering: true, flower_color:'white', flower_season:'summer', foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, mild herbal',
     native_region: 'Paraguay, Brazil (South America)', native_climate: 'Subtropical to tropical highland',
-    description: 'd然零卡甜味剂，叶片甜度是蔗糖的200-300倍。喜温暖湿润环境。摘心促进分枝提高产量。',
+    description: '天然零卡甜味剂，叶片甜度是蔗糖的200-300倍。喜温暖湿润环境。摘心促进分枝提高产量。',
     human_friendly_score: 78
   },
   {
@@ -940,7 +940,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['seed'], common_pests:['aphids', 'spider mites', 'swallowtail caterpillars'],
 		flowering: true, flower_color:'yellow', flower_season:'summer', foliage_color: ['green', 'blue-green'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, anise-like',
 		native_region: 'Eastern Mediterranean, Southern Russia', native_climate: 'Mediterranean to temperate',
-		description: '羽状细叶清香略甜，适合Combo鱼类和酸奶油。喜凉爽环境，高温易抽薹。需全日照或半日照。',
+		description: '羽状细叶清香略甜，适合搭配鱼类和酸奶油。喜凉爽环境，高温易抽薹。需全日照或半日照。',
 		human_friendly_score: 76
 	},
 	{
@@ -958,7 +958,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'division'], common_pests:['spider mites', 'powdery mildew', 'rust'],
 		flowering: true, flower_color:'green-white', flower_season:'summer', foliage_color: ['green', 'glossy'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like',
 		native_region: 'Southern Europe, Western Asia', native_climate: 'Mediterranean to temperate',
-		description: '法国料理四大香草之一，有甘草甜香。需排水良好土壤，不宜过度Water。扦插繁殖（子不纯）。',
+		description: '法国料理四大香草之一，有甘草甜香。需排水良好土壤，不宜过度浇水。扦插繁殖（种子不纯）。',
 		human_friendly_score: 72
 	},
 	{
@@ -1012,7 +1012,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['stem cutting', 'layering', 'seed'], common_pests:['spider mites', 'whitefly', 'aphids'],
 		flowering: true, flower_color:'white-pink', flower_season:'summer', foliage_color: ['grey-green', 'soft'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like, floral, slightly spicy',
 		native_region: 'Mediterranean region (Cyprus, Turkey)', native_climate: 'Mediterranean',
-		description: '牛至的甜味近亲，香气柔和不辛辣。适合鸡肉和蔬菜调味。喜全日照，Indoor需充足光照。',
+		description: '牛至的甜味近亲，香气柔和不辛辣。适合鸡肉和蔬菜调味。喜全日照，室内需充足光照。',
 		human_friendly_score: 74
 	},
 	{
@@ -1030,7 +1030,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'runners', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
 		native_region: 'Central America, Caribbean', native_climate: 'Tropical rainforest understory',
-		description: '经典IndoorFern，悬垂盆栽效果极佳。需经常喷水保持高湿。空气净化能力强。',
+		description: '经典室内蕨类，悬垂盆栽效果极佳。需经常喷水保持高湿。空气净化能力强。',
 		human_friendly_score: 85
 	},
 	{
@@ -1066,7 +1066,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: false, repotting_frequency_years: 2, propagation_methods:['spores', 'division'], common_pests:['scale', 'mealybugs', 'slugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: true, pet_friendly: true, fragrance: null,
 		native_region: 'Southeast Asia, Polynesia, Australia', native_climate: 'Tropical rainforest',
-		description: '叶片波浪形如鸟巢，有光泽的鲜绿色。比多数Fern耐旱，适合浴室环境。Water避免淋入叶心。',
+		description: '叶片波浪形如鸟巢，有光泽的鲜绿色。比多数蕨类耐旱，适合浴室环境。浇水避免淋入叶心。',
 		human_friendly_score: 82
 	},
 	{
@@ -1084,7 +1084,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 3, propagation_methods:['offsets', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Australia, New Guinea, New Caledonia', native_climate: 'Tropical to subtropical',
-		description: '形如鹿角的附生Fern，可壁挂栽培。有两叶型：基部的营养叶和上方的孢子叶。',
+		description: '形如鹿角的附生蕨类，可壁挂栽培。有两种叶型：基部的营养叶和上方的孢子叶。',
 		human_friendly_score: 76
 	},
 	{
@@ -1102,7 +1102,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'white-variegated'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Southern Europe, Asia, Africa (worldwide distribution)', native_climate: 'Temperate to subtropical',
-	 description: '斑叶品银白绿相间。比其他Fern更耐低湿和少光环境，适合Indoor盆栽新手。',
+	 description: '斑叶品种银白绿相间。比其他蕨类更耐低湿和少光环境，适合室内盆栽新手。',
 		human_friendly_score: 80
 	},
 	{
@@ -1120,7 +1120,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['blue-green', 'grey-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Central and South America', native_climate: 'Tropical to subtropical',
-		description: '叶片呈独特的蓝绿色调，直立羽状。根茎匍匐覆盖白粉。比其他Fern更耐旱，养护较简单。',
+		description: '叶片呈独特的蓝绿色调，直立羽状。根茎匍匐覆盖白粉。比其他蕨类更耐旱，养护较简单。',
 		human_friendly_score: 78
 	},
 	{
@@ -1138,7 +1138,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'slugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Fiji, New Caledonia, Vanuatu', native_climate: 'Tropical island',
-		description: '毛茸茸的根茎露出土面形如兔脚，观赏性强。适合浅盆栽或附生板植。',
+		description: '毛茸茸的根茎露出土面形如兔脚，观赏性强。适合浅盆栽种或附生板植。',
 		human_friendly_score: 74
 	},
 	{
@@ -1156,7 +1156,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: false, repotting_frequency_years: 3, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bright green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Southeast Asia (Thailand, Malaysia, Indonesia)', native_climate: 'Tropical rainforest',
-		description: '叶片表面有鳄鱼皮般的凹凸纹理，独特有趣。附生Fern，适合板植或高湿环境。',
+		description: '叶片表面有鳄鱼皮般的凹凸纹理，独特有趣。附生蕨类，适合板植或高湿环境。',
 		human_friendly_score: 72
 	},
 	{
@@ -1174,7 +1174,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'mealybugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['green', 'bronze-green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'New Caledonia', native_climate: 'Tropical island',
-		description: '迷你树蕨外观，新叶为铜红色。直立生长有小型树干，是IndoorFern中少有的树形品。',
+		description: '迷你树蕨外观，新叶为铜红色。直立生长有小型树干，是室内蕨类中少有的树形品种。',
 		human_friendly_score: 74
 	},
 	{
@@ -1192,7 +1192,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'easy', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'spores'], common_pests:['scale', 'slugs', 'spider mites'],
 		flowering: false, flower_color:null, flower_season:null, foliage_color: ['copper-red', 'orange', 'green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'East Asia (China, Japan, Korea, Philippines)', native_climate: 'Temperate to subtropical',
-		description: '新叶铜红色至橙红色，后转为绿色。是Fern中少有的多色品。耐寒力在Fern中突出。',
+		description: '新叶铜红色至橙红色，后转为绿色。是蕨类中少有的多色品种。耐寒力在蕨类中突出。',
 		human_friendly_score: 76
 	},
 	{
@@ -1228,7 +1228,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'beginner', pruning_needed: true, repotting_frequency_years: 2, propagation_methods:['division', 'stem cutting'], common_pests:['aphids', 'spider mites'],
 		flowering: true, flower_color:'green-brown', flower_season:'summer', foliage_color: ['green'], air_purifying: false, pet_friendly: true, fragrance: null,
 		native_region: 'Madagascar', native_climate: 'Tropical wetland',
-		description: '伞形苞叶如风车展开，可水培或半水培。生长迅速易繁殖。适合Indoor水景装饰。',
+		description: '伞形苞叶如风车展开，可水培或半水培。生长迅速易繁殖。适合室内水景装饰。',
 		human_friendly_score: 78
 	},
 	{
@@ -1264,7 +1264,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'seed'], common_pests:['aphids', 'spider mites', 'slugs'],
 		flowering: true, flower_color:'white, pink, yellow', flower_season:'spring-summer', foliage_color: ['dark green', 'glossy'], air_purifying: false, pet_friendly: false, fragrance: 'mild, pleasant',
 		native_region: 'South Africa', native_climate: 'Subtropical wetland',
-		description: '白色佛焰苞优雅，可水培或湿地栽培。喜凉爽湿润环境。休眠期减少Water。全株有毒需注意。',
+		description: '白色佛焰苞优雅，可水培或湿地栽培。喜凉爽湿润环境。休眠期减少浇水。全株有毒需注意。',
 		human_friendly_score: 68
 	},
 	{
@@ -1282,7 +1282,7 @@ export const SPECIALTY_PLANTS: PlantDetail[] = [
 		difficulty_level: 'moderate', pruning_needed: true, repotting_frequency_years: 1, propagation_methods:['division', 'seed', 'tubers'], common_pests:['aphids', 'spider mites', 'water lily beetles'],
 		flowering: true, flower_color:'white, pink, red, yellow', flower_season:'summer', foliage_color: ['green', 'red-tinged'], air_purifying: false, pet_friendly: true, fragrance: 'sweet, honey-like',
 		native_region: 'Temperate and tropical regions worldwide', native_climate: 'Temperate to tropical aquatic',
-		description: '小型睡莲品适合Indoor水景容器栽培。需静水和充足日照（6h+）。冬季休眠越冬。',
+		description: '小型睡莲品种适合室内水景容器栽培。需静水和充足日照（6h+）。冬季休眠越冬。',
 		human_friendly_score: 65
 	},
 ];
